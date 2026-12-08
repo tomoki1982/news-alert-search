@@ -5,64 +5,64 @@
     "updatedAt": "2026-12-07T02:14:01+09:00"
   },
   "https://assets.wor.jp/rss/rdf/nikkei/news.rdf": {
-    "etag": "W/\"914e300b24415f307c3c71147a7c3161\"",
-    "lastModified": "Tue, 08 Dec 2026 07:22:11 GMT",
-    "updatedAt": "2026-12-08T17:16:25+09:00"
+    "etag": "W/\"288353919b32db8ce72eb444510835ad\"",
+    "lastModified": "Tue, 08 Dec 2026 20:22:40 GMT",
+    "updatedAt": "2026-12-09T05:33:15+09:00"
   },
   "https://assets.wor.jp/rss/rdf/nikkei/economy.rdf": {
-    "etag": "W/\"1ca444b1b296ce9212294d3168538d8a\"",
-    "lastModified": "Tue, 08 Dec 2026 07:23:02 GMT",
-    "updatedAt": "2026-12-08T17:16:25+09:00"
+    "etag": "W/\"177c236973f124770f816d0539be8df1\"",
+    "lastModified": "Tue, 08 Dec 2026 20:15:39 GMT",
+    "updatedAt": "2026-12-09T05:33:15+09:00"
   },
   "https://assets.wor.jp/rss/rdf/nikkei/business.rdf": {
-    "etag": "W/\"896f8c6e262e207f8d4744ed5f4dd260\"",
-    "lastModified": "Tue, 08 Dec 2026 07:20:08 GMT",
-    "updatedAt": "2026-12-08T17:16:25+09:00"
+    "etag": "W/\"e66d5b1ad01e2389d99fb973087f4f03\"",
+    "lastModified": "Tue, 08 Dec 2026 20:19:32 GMT",
+    "updatedAt": "2026-12-09T05:33:15+09:00"
   },
   "https://assets.wor.jp/rss/rdf/nikkei/markets.rdf": {
-    "etag": "W/\"1496599e63ed5e8e8082e4df2d684b43\"",
-    "lastModified": "Tue, 08 Dec 2026 07:23:40 GMT",
-    "updatedAt": "2026-12-08T17:16:25+09:00"
+    "etag": "W/\"6c921d35be3fba4d8a6d6a70904dad52\"",
+    "lastModified": "Tue, 08 Dec 2026 20:21:47 GMT",
+    "updatedAt": "2026-12-09T05:33:15+09:00"
   },
   "https://www.tdb.co.jp/rss/jouhou.rdf": {
-    "etag": "W/\"5045-66216676fc4d6\"",
+    "etag": "\"5045-66216676fc4d6\"",
     "lastModified": "Tue, 08 Dec 2026 02:50:24 GMT",
-    "updatedAt": "2026-12-08T17:16:24+09:00"
+    "updatedAt": "2026-12-09T05:33:14+09:00"
   },
   "https://www.tsr-net.co.jp/rss/news_status.xml": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 06:21:34 GMT",
-    "updatedAt": "2026-12-08T17:16:25+09:00"
+    "lastModified": "Tue, 08 Dec 2026 15:05:12 GMT",
+    "updatedAt": "2026-12-09T05:33:16+09:00"
   },
   "https://www.tsr-net.co.jp/rss/news_flash.xml": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 06:21:34 GMT",
-    "updatedAt": "2026-12-08T17:16:26+09:00"
+    "lastModified": "Tue, 08 Dec 2026 15:05:12 GMT",
+    "updatedAt": "2026-12-09T05:33:17+09:00"
   },
   "https://www.tsr-net.co.jp/rss/news.xml": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 06:21:34 GMT",
-    "updatedAt": "2026-12-08T17:16:27+09:00"
+    "lastModified": "Tue, 08 Dec 2026 15:05:12 GMT",
+    "updatedAt": "2026-12-09T05:33:17+09:00"
   },
   "https://www.tsr-net.co.jp/rss/news_analysis.xml": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 06:21:34 GMT",
-    "updatedAt": "2026-12-08T17:16:28+09:00"
+    "lastModified": "Tue, 08 Dec 2026 15:05:12 GMT",
+    "updatedAt": "2026-12-09T05:33:18+09:00"
   },
   "https://www.tsr-net.co.jp/rss/news_detail.xml": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 06:21:38 GMT",
-    "updatedAt": "2026-12-08T17:16:29+09:00"
+    "lastModified": "Tue, 08 Dec 2026 15:05:18 GMT",
+    "updatedAt": "2026-12-09T05:33:19+09:00"
   },
   "https://www.mlit.go.jp/saigai.rdf": {
     "etag": "W/\"79a9ea6915bc1f9c3e062677257b607c\"",
     "lastModified": "Wed, 18 Nov 2026 19:37:39 GMT",
-    "updatedAt": "2026-12-08T17:16:30+09:00"
+    "updatedAt": "2026-12-09T05:33:20+09:00"
   },
   "https://www.mlit.go.jp/pressrelease.rdf": {
     "etag": "W/\"96d25599027535d672a6b5891717c060\"",
     "lastModified": "Tue, 08 Dec 2026 05:22:38 GMT",
-    "updatedAt": "2026-12-08T17:16:30+09:00"
+    "updatedAt": "2026-12-09T05:33:21+09:00"
   },
   "https://oilgas-info.jogmec.go.jp/rsslist/report_all.xml": {
     "etag": "\"1700-64c02d470b69a\"",
@@ -72,7 +72,7 @@
   "https://www.customs.go.jp/news.rss": {
     "etag": "",
     "lastModified": "Tue, 08 Dec 2026 00:00:35 GMT",
-    "updatedAt": "2026-12-08T17:16:31+09:00"
+    "updatedAt": "2026-12-09T05:33:22+09:00"
   },
   "https://assets.wor.jp/rss/rdf/bloomberg/opinion.rdf": {
     "etag": "W/\"974cd70ddba6d11bfa163074d9bf5dfa\"",
@@ -140,9 +140,9 @@
     "updatedAt": "2026-07-18T12:36:16+09:00"
   },
   "https://www.cao.go.jp/rss/news.rdf": {
-    "etag": "W/\"18e9-662190ffefe78\"",
+    "etag": "\"18e9-662190ffefe78\"",
     "lastModified": "Tue, 08 Dec 2026 06:00:42 GMT",
-    "updatedAt": "2026-12-08T17:16:35+09:00"
+    "updatedAt": "2026-12-09T05:33:27+09:00"
   },
   "https://www.mof.go.jp/rss/index.xml": {
     "etag": "\"4d71-61c7f0b897cb3\"",
@@ -151,33 +151,33 @@
   },
   "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.atom": {
     "etag": "",
-    "lastModified": "Tue, 08 Dec 2026 08:15:44 GMT",
-    "updatedAt": "2026-12-08T17:16:35+09:00"
+    "lastModified": "Tue, 08 Dec 2026 20:33:24 GMT",
+    "updatedAt": "2026-12-09T05:33:28+09:00"
   },
   "https://www.eia.gov/rss/todayinenergy.xml": {
-    "etag": "\"0e84d5c5386dd1:0\"",
-    "lastModified": "Mon, 07 Dec 2026 14:00:48 GMT",
-    "updatedAt": "2026-12-08T17:16:35+09:00"
+    "etag": "\"02c0261a87dd1:0\"",
+    "lastModified": "Tue, 08 Dec 2026 13:43:48 GMT",
+    "updatedAt": "2026-12-09T05:33:28+09:00"
   },
   "https://www.gdacs.org/xml/rss.xml": {
-    "etag": "\"b6cf6849ec86dd1:0\"",
-    "lastModified": "Tue, 08 Dec 2026 08:15:29 GMT",
-    "updatedAt": "2026-12-08T17:16:36+09:00"
+    "etag": "\"eda156475287dd1:0\"",
+    "lastModified": "Tue, 08 Dec 2026 20:25:34 GMT",
+    "updatedAt": "2026-12-09T05:33:30+09:00"
   },
   "https://www.freightwaves.com/rss": {
-    "etag": "W/\"ab9efa36bb9de4b4fbcf7b74d2c12ff6\"",
-    "lastModified": "Mon, 07 Dec 2026 22:22:22 GMT",
-    "updatedAt": "2026-12-08T17:16:37+09:00"
+    "etag": "W/\"1648cb51ed0faaf6229b81b8d221f364\"",
+    "lastModified": "Tue, 08 Dec 2026 20:16:35 GMT",
+    "updatedAt": "2026-12-09T05:33:31+09:00"
   },
   "https://www.supplychaindive.com/feeds/news/": {
     "etag": "",
-    "lastModified": "Mon, 07 Dec 2026 14:57:00 GMT",
-    "updatedAt": "2026-12-08T17:16:37+09:00"
+    "lastModified": "Tue, 08 Dec 2026 17:26:00 GMT",
+    "updatedAt": "2026-12-09T05:33:31+09:00"
   },
   "https://www.digitimes.com/rss/daily.xml": {
-    "etag": "\"02db220ea86dd1:0\"",
-    "lastModified": "Tue, 08 Dec 2026 08:00:02 GMT",
-    "updatedAt": "2026-12-08T17:16:38+09:00"
+    "etag": "\"80a37fb64e87dd1:0\"",
+    "lastModified": "Tue, 08 Dec 2026 20:00:03 GMT",
+    "updatedAt": "2026-12-09T05:33:31+09:00"
   },
   "https://www.eetimes.com/feed/": {
     "etag": "W/\"33fbea68ecfb78a2a1e312564630a627\"",
@@ -185,19 +185,19 @@
     "updatedAt": "2026-11-01T11:18:12+09:00"
   },
   "https://semiengineering.com/feed/": {
-    "etag": "W/\"2f0701c087f30b60887fde9e01518ef5\"",
-    "lastModified": "Mon, 07 Dec 2026 23:45:16 GMT",
-    "updatedAt": "2026-12-08T17:16:39+09:00"
+    "etag": "W/\"00be077c03dcad253f0c05f0ca433d33\"",
+    "lastModified": "Tue, 08 Dec 2026 19:54:46 GMT",
+    "updatedAt": "2026-12-09T05:33:33+09:00"
   },
   "https://www.fca.org.uk/news/rss.xml": {
-    "etag": "W/\"1796705931\"",
-    "lastModified": "Tue, 08 Dec 2026 04:58:51 GMT",
-    "updatedAt": "2026-12-08T17:16:39+09:00"
+    "etag": "W/\"1796754733\"",
+    "lastModified": "Tue, 08 Dec 2026 18:32:13 GMT",
+    "updatedAt": "2026-12-09T05:33:33+09:00"
   },
   "https://www.gov.uk/government/organisations/export-control-joint-unit.atom": {
     "etag": "W/\"ef64c62f487adac9669e1bb95dbe355b\"",
     "lastModified": "",
-    "updatedAt": "2026-12-08T17:16:40+09:00"
+    "updatedAt": "2026-12-09T05:33:34+09:00"
   },
   "https://agenciabrasil.ebc.com.br/rss.xml": {
     "etag": "\"1793483782-1\"",
@@ -215,19 +215,19 @@
     "updatedAt": "2026-11-01T11:18:18+09:00"
   },
   "https://www.gov.uk/government/organisations/department-for-transport.atom": {
-    "etag": "W/\"f8d82c42c842a35ca05067c449012f99\"",
+    "etag": "W/\"ee2fc05e3af076006efe0b1b4ed60524\"",
     "lastModified": "",
-    "updatedAt": "2026-12-08T17:16:40+09:00"
+    "updatedAt": "2026-12-09T05:33:35+09:00"
   },
   "https://www.euronews.com/rss": {
-    "etag": "\"fad6283ca1cfbc45c97416b7212ee5b5-gzip\"",
-    "lastModified": "Tue, 08 Dec 2026 08:07:07 GMT",
-    "updatedAt": "2026-12-08T17:16:41+09:00"
+    "etag": "\"94b51a3dfa3c66e9eb6736377dd66861-gzip\"",
+    "lastModified": "Tue, 08 Dec 2026 20:14:44 GMT",
+    "updatedAt": "2026-12-09T05:33:35+09:00"
   },
   "https://www.mof.go.jp/news.rss": {
-    "etag": "\"73ef-6621a1c6f6c80\"",
-    "lastModified": "Tue, 08 Dec 2026 07:15:46 GMT",
-    "updatedAt": "2026-12-08T17:16:42+09:00"
+    "etag": "\"73ee-6621ba5a5a7c0\"",
+    "lastModified": "Tue, 08 Dec 2026 09:05:43 GMT",
+    "updatedAt": "2026-12-09T05:33:36+09:00"
   },
   "https://www.semi.org/en/rss.xml": {
     "etag": "W/\"1791983602\"",
