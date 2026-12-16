@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:46:45+09:00",
+  "generatedAt": "2026-12-17T03:58:58+09:00",
   "connectTimeoutSec": 3,
   "readTimeoutSec": 5,
   "timeoutSec": 5,
@@ -9,8 +9,8 @@
       "url": "https://www.jetro.go.jp/rss/biznews.xml",
       "category": "公的",
       "status": 200,
-      "elapsedMs": 512,
-      "bytes": 16644,
+      "elapsedMs": 562,
+      "bytes": 16754,
       "items": 40,
       "error": ""
     },
@@ -19,7 +19,7 @@
       "url": "https://www.tdb.co.jp/rss/jouhou.rdf",
       "category": "倒産",
       "status": 200,
-      "elapsedMs": 1025,
+      "elapsedMs": 810,
       "bytes": 20631,
       "items": 40,
       "error": ""
@@ -29,8 +29,8 @@
       "url": "https://assets.wor.jp/rss/rdf/nikkei/news.rdf",
       "category": "速報",
       "status": 200,
-      "elapsedMs": 162,
-      "bytes": 14179,
+      "elapsedMs": 192,
+      "bytes": 14150,
       "items": 30,
       "error": ""
     },
@@ -39,8 +39,8 @@
       "url": "https://assets.wor.jp/rss/rdf/nikkei/economy.rdf",
       "category": "政治・経済",
       "status": 200,
-      "elapsedMs": 76,
-      "bytes": 14374,
+      "elapsedMs": 52,
+      "bytes": 14337,
       "items": 30,
       "error": ""
     },
@@ -49,8 +49,8 @@
       "url": "https://assets.wor.jp/rss/rdf/nikkei/business.rdf",
       "category": "ビジネス",
       "status": 200,
-      "elapsedMs": 95,
-      "bytes": 14409,
+      "elapsedMs": 51,
+      "bytes": 14276,
       "items": 30,
       "error": ""
     },
@@ -59,8 +59,8 @@
       "url": "https://assets.wor.jp/rss/rdf/nikkei/markets.rdf",
       "category": "マーケット",
       "status": 200,
-      "elapsedMs": 83,
-      "bytes": 14048,
+      "elapsedMs": 60,
+      "bytes": 14076,
       "items": 30,
       "error": ""
     },
@@ -69,7 +69,7 @@
       "url": "https://www.tsr-net.co.jp/rss/news_status.xml",
       "category": "倒産",
       "status": 200,
-      "elapsedMs": 777,
+      "elapsedMs": 619,
       "bytes": 9133,
       "items": 10,
       "error": ""
@@ -79,8 +79,8 @@
       "url": "https://www.tsr-net.co.jp/rss/news_flash.xml",
       "category": "速報",
       "status": 200,
-      "elapsedMs": 536,
-      "bytes": 10041,
+      "elapsedMs": 594,
+      "bytes": 10073,
       "items": 10,
       "error": ""
     },
@@ -89,8 +89,8 @@
       "url": "https://www.tsr-net.co.jp/rss/news.xml",
       "category": "ニュース",
       "status": 200,
-      "elapsedMs": 524,
-      "bytes": 7666,
+      "elapsedMs": 625,
+      "bytes": 7818,
       "items": 10,
       "error": ""
     },
@@ -99,7 +99,7 @@
       "url": "https://www.tsr-net.co.jp/rss/news_analysis.xml",
       "category": "レポート",
       "status": 200,
-      "elapsedMs": 706,
+      "elapsedMs": 594,
       "bytes": 71306,
       "items": 10,
       "error": ""
@@ -109,7 +109,7 @@
       "url": "https://www.tsr-net.co.jp/rss/news_detail.xml",
       "category": "エピソード",
       "status": 200,
-      "elapsedMs": 644,
+      "elapsedMs": 623,
       "bytes": 7740,
       "items": 10,
       "error": ""
@@ -119,9 +119,9 @@
       "url": "https://www.boj.or.jp/rss/statistics.xml",
       "category": "統計",
       "status": 200,
-      "elapsedMs": 650,
-      "bytes": 18223,
-      "items": 56,
+      "elapsedMs": 740,
+      "bytes": 18546,
+      "items": 57,
       "error": ""
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://journal.meti.go.jp/",
       "category": "ジャーナル",
       "status": 202,
-      "elapsedMs": 162,
+      "elapsedMs": 229,
       "bytes": 0,
       "items": 0,
       "error": ""
@@ -139,7 +139,7 @@
       "url": "https://www.mlit.go.jp/saigai.rdf",
       "category": "災害",
       "status": 304,
-      "elapsedMs": 937,
+      "elapsedMs": 615,
       "bytes": 0,
       "items": 0,
       "error": ""
@@ -149,19 +149,19 @@
       "url": "https://www.mlit.go.jp/pressrelease.rdf",
       "category": "ニュース",
       "status": 200,
-      "elapsedMs": 141,
-      "bytes": 10217,
-      "items": 17,
+      "elapsedMs": 120,
+      "bytes": 15238,
+      "items": 26,
       "error": ""
     },
     {
       "name": "税関",
       "url": "https://www.customs.go.jp/news.rss",
       "category": "税関",
-      "status": 200,
-      "elapsedMs": 628,
-      "bytes": 30971,
-      "items": 100,
+      "status": 304,
+      "elapsedMs": 608,
+      "bytes": 0,
+      "items": 0,
       "error": ""
     },
     {
@@ -299,8 +299,8 @@
       "url": "https://www.cao.go.jp/rss/news.rdf",
       "category": "政治・経済",
       "status": 200,
-      "elapsedMs": 1302,
-      "bytes": 6464,
+      "elapsedMs": 1196,
+      "bytes": 6474,
       "items": 10,
       "error": ""
     },
@@ -309,9 +309,9 @@
       "url": "https://www.boj.or.jp/rss/whatsnew.xml",
       "category": "政治・経済",
       "status": 200,
-      "elapsedMs": 221,
-      "bytes": 19797,
-      "items": 59,
+      "elapsedMs": 663,
+      "bytes": 20152,
+      "items": 60,
       "error": ""
     },
     {
@@ -319,9 +319,9 @@
       "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.atom",
       "category": "災害",
       "status": 200,
-      "elapsedMs": 136,
-      "bytes": 2765,
-      "items": 3,
+      "elapsedMs": 117,
+      "bytes": 9511,
+      "items": 12,
       "error": ""
     },
     {
@@ -329,7 +329,7 @@
       "url": "https://www.eia.gov/rss/todayinenergy.xml",
       "category": "エネルギー",
       "status": 304,
-      "elapsedMs": 273,
+      "elapsedMs": 241,
       "bytes": 0,
       "items": 0,
       "error": ""
@@ -339,9 +339,9 @@
       "url": "https://www.gdacs.org/xml/rss.xml",
       "category": "災害",
       "status": 200,
-      "elapsedMs": 3659,
-      "bytes": 635911,
-      "items": 207,
+      "elapsedMs": 9949,
+      "bytes": 663266,
+      "items": 216,
       "error": ""
     },
     {
@@ -349,8 +349,8 @@
       "url": "https://reliefweb.int/updates/rss.xml",
       "category": "災害",
       "status": 200,
-      "elapsedMs": 996,
-      "bytes": 132861,
+      "elapsedMs": 607,
+      "bytes": 97539,
       "items": 20,
       "error": ""
     },
@@ -359,8 +359,8 @@
       "url": "https://www.freightwaves.com/rss",
       "category": "運輸",
       "status": 200,
-      "elapsedMs": 193,
-      "bytes": 463817,
+      "elapsedMs": 137,
+      "bytes": 512338,
       "items": 50,
       "error": ""
     },
@@ -369,8 +369,8 @@
       "url": "https://www.supplychaindive.com/feeds/news/",
       "category": "運輸",
       "status": 200,
-      "elapsedMs": 139,
-      "bytes": 8955,
+      "elapsedMs": 581,
+      "bytes": 9138,
       "items": 10,
       "error": ""
     },
@@ -379,9 +379,9 @@
       "url": "https://www.digitimes.com/rss/daily.xml",
       "category": "半導体",
       "status": 200,
-      "elapsedMs": 520,
-      "bytes": 42340,
-      "items": 39,
+      "elapsedMs": 262,
+      "bytes": 37196,
+      "items": 35,
       "error": ""
     },
     {
@@ -389,8 +389,8 @@
       "url": "https://www.tomshardware.com/feeds/all",
       "category": "半導体",
       "status": 200,
-      "elapsedMs": 266,
-      "bytes": 930786,
+      "elapsedMs": 166,
+      "bytes": 967599,
       "items": 50,
       "error": ""
     },
@@ -399,8 +399,8 @@
       "url": "https://semiengineering.com/feed/",
       "category": "半導体",
       "status": 200,
-      "elapsedMs": 887,
-      "bytes": 70134,
+      "elapsedMs": 1168,
+      "bytes": 77705,
       "items": 10,
       "error": ""
     },
@@ -409,7 +409,7 @@
       "url": "https://www.fca.org.uk/news/rss.xml",
       "category": "経済",
       "status": 200,
-      "elapsedMs": 125,
+      "elapsedMs": 226,
       "bytes": 59725,
       "items": 20,
       "error": ""
@@ -419,8 +419,8 @@
       "url": "https://www.gov.uk/government/organisations/export-control-joint-unit.atom",
       "category": "運輸",
       "status": 200,
-      "elapsedMs": 352,
-      "bytes": 13174,
+      "elapsedMs": 228,
+      "bytes": 12951,
       "items": 20,
       "error": ""
     },
@@ -429,8 +429,8 @@
       "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
       "category": "公的",
       "status": 200,
-      "elapsedMs": 502,
-      "bytes": 7057,
+      "elapsedMs": 590,
+      "bytes": 7451,
       "items": 10,
       "error": ""
     },
@@ -439,7 +439,7 @@
       "url": "https://www.engineeringnews.co.za/page/home/feed",
       "category": "経済",
       "status": 200,
-      "elapsedMs": 664,
+      "elapsedMs": 446,
       "bytes": 12263,
       "items": 8,
       "error": ""
@@ -449,7 +449,7 @@
       "url": "https://www.gov.uk/government/organisations/export-control-joint-unit.atom",
       "category": "運輸",
       "status": 304,
-      "elapsedMs": 66,
+      "elapsedMs": 28,
       "bytes": 0,
       "items": 0,
       "error": ""
@@ -459,8 +459,8 @@
       "url": "https://www.gov.uk/government/organisations/department-for-transport.atom",
       "category": "運輸",
       "status": 200,
-      "elapsedMs": 219,
-      "bytes": 12638,
+      "elapsedMs": 28,
+      "bytes": 12509,
       "items": 20,
       "error": ""
     },
@@ -469,8 +469,8 @@
       "url": "https://www.euronews.com/rss",
       "category": "ニュース",
       "status": 200,
-      "elapsedMs": 160,
-      "bytes": 33202,
+      "elapsedMs": 63,
+      "bytes": 33528,
       "items": 50,
       "error": ""
     },
@@ -479,8 +479,8 @@
       "url": "https://www.mof.go.jp/news.rss",
       "category": "政治・経済",
       "status": 200,
-      "elapsedMs": 1140,
-      "bytes": 29285,
+      "elapsedMs": 540,
+      "bytes": 29286,
       "items": 100,
       "error": ""
     }
